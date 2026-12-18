@@ -1,5 +1,7 @@
 # Overleaf MCP Server: AI editing for real LaTeX papers
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-yangzichao-mcp-server-overleaf-0e4e693e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-yangzichao-mcp-server-overleaf-0e4e693e)
+
 [![npm version](https://img.shields.io/npm/v/mcp-server-overleaf?logo=npm&label=npm)](https://www.npmjs.com/package/mcp-server-overleaf)
 [![Build](https://github.com/yangzichao/mcp-server-overleaf/actions/workflows/check.yml/badge.svg)](https://github.com/yangzichao/mcp-server-overleaf/actions/workflows/check.yml)
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-listed-16A34A)](#find-it-in-the-mcp-registry)
